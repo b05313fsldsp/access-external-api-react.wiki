@@ -18,7 +18,7 @@ export default class Demo extends React.Component {
 import ReactDOM from 'react-dom'
 import Demo from './Demo.jsx'
 ReactDOM.render(<Demo/>, document.getElementById('root'));
-```
+
 <!doctype html>
 <html>
   <head>
