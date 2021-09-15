@@ -55,48 +55,25 @@ JS 程式碼分散封裝
 ### 環境配置
 
 ###### webpack.config.js
+```
+var path = require('path');
+var webpack = require('webpack');
+module.exports = {
+};
+
+----------
+
+
+
+
+
 
 
 
 ```
-// Demo.jsx
-import React from 'react'
-import CustomButton from './CustomButton.jsx'
-export default class Demo extends React.Component {
-  constructor(props) {
-    super(props);
-  }
-  render() {
-    return <CustomButton text='C8763'/>;
-  }
-}
 
----
 
-// CustomButton.jsx
-import React from 'react'
-export default class CustomButton extends React.Component {
-  constructor(props) {
-    super(props);
-  }
-  render() {
-    return <button> {this.props.text} </button>;
-  }
-}
 
----------------------------------------------------------------------
-// Demo.jsx
-import React from 'react'
-import CustomButton from './CustomButton.jsx'
-export default class Demo extends React.Component {
-  constructor(props) {
-    super(props);
-  }
-  render() {
-    return (
-	  <CustomButton>
-	    <button> {...} </button>
-      </CustomButton>
-	);
-  }
-}
+
+
+
