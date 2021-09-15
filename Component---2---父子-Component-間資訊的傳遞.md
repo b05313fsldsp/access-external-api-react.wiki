@@ -71,6 +71,26 @@ export default class CustomButton extends React.Component {
     return {this.props.children};
   }
 }
+```
+按下 Button 觸發 callback function
+觸發父 Component setState
+父 Component 重繪
+改變 Item props
+Item 重繪
+
+###### props 傳遞技巧 - 資料只能在父子間傳遞，而且一般來說是父傳子，所以如果有兩個子元件想要溝通，資料通常會在父元件取得，再往下傳，由一個子元件的 callback function 觸發父元件重繪，改變另一個子元件的 props。比如說想設計一個 Button，按下後會新增一個 Item，那我們可能會這樣設計：
+```
+按下 Button 觸發 callback function
+觸發父 Component setState
+父 Component 重繪
+改變 Item props
+Item 重繪
+```
+###### props 傳遞地獄
+```
+當 Component 愈疊愈多層，想要把資料從最頂層的元件傳到最底層的元件就會愈麻煩，就是所謂的 props 傳遞地獄。
+解決方法是使用後端框架 (EX: Redux) 將 state 集中起來，以便管理。
+Redux 在第四篇會介紹。
 
 
 
