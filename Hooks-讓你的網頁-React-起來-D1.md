@@ -1,7 +1,8 @@
 # [Day 04 - 計數器] 把 HTML 寫在 JavaScript 中！？ - JSX 的使用
-###### Hooks 讓你的網頁 React 起來 C1
-###### CodePen example 
+###### Hooks 讓你的網頁 React 起來 D1
+###### 在特定的 HTML 元素上使用 addEventListener 去監聽事件，再透過 textContent 去修改元素內的文字內容就可以了。透過 JSX 等於我們可以直接把 HTML 放到 JavaScript 中去操作，不再需要先用 querySelector 去選到該元素後才能換掉，而是可以在 HTML 中直接帶入 JavaScript 的變數。 如果現在希望某個使用者的「最佳解答」超過一定數目就在個人資料中額外出現一個獎勵標章時，透過 JSX 這種把 HTML 寫在 JavaScript 中的方式，就可以直接使用 if 判斷式。
 
+###### 用 JSX 寫 Hello World
 ```
 <!-- HTML -->
 
@@ -26,6 +27,9 @@ ReactDOM.render(
   <h1>Hello, world!</h1>,
 
 ```
+###### 在 JSX 這裡面放入 JavaScript 的變數、執行 if...else 判斷式、進行迴圈等等。你可以把 JSX 看成是一個增強版的 HTML，讓我們可以用更簡便的方法對 HTML 進行的修改和操作。 簡單的說，在 JSX 的加持之下，讓開發者可以把 JavaScript 內的用法與程式邏輯，直接套用到 HTML 的元素上，就是一個「強化版 HTML 」的概念！
+
+###### 記得載入 React 和 ReactDOM 套件 - 這裡你可能會好奇，為什麼可以直接在 JavaScript 中使用 ReactDOM.render 這個方法，而且可以直接在裡面就開始撰寫 JSX 呢？這是因為，在剛剛 React 提供的這個 HelloWorld 樣板 中，已經幫我們在 Codepen 中載入所需的套件了，你可以點選 JavaScript 側邊欄中的齒輪 ... 會看到有使用了名為 Babel 的 JavaScript 前處理器（Preprocessor），因為 JavaScript 這幾年更新的非常快速，有些最新的語法部分瀏覽器可能尚未支援，而 Babel 就是用來讓 JavaScript 可以正常運作在不同版本的瀏覽器上。
 
 ###### 也可以看到這個 HelloWorld 樣板中，已經預先載入兩個 JavaScript 套件，分別是 React 和 ReactDOM 這兩個套件。其中 React 這個套件就可去解讀 JSX 的內容，而 ReactDOM 則可以讓所撰寫的內容，放置到特定 HTML DOM 中的元素上。
 
@@ -34,11 +38,16 @@ ReactDOM.render(
 
 https://unpkg.com/react/umd/react.development.js
 
+import React from 'react';
+
 ---
 
 // ReactDOM
 
 https://unpkg.com/react-dom/umd/react-dom.development.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
 
 
 
