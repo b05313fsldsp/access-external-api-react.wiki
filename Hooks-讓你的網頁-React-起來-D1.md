@@ -1,4 +1,4 @@
-# [Day 04 - 計數器] 把 HTML 寫在 JavaScript 中！？ - JSX 的使用
+###### [Day 04 - 計數器] 把 HTML 寫在 JavaScript 中！？ - JSX 的使用
 ###### Hooks 讓你的網頁 React 起來 D1
 ###### 在特定的 HTML 元素上使用 addEventListener 去監聽事件，再透過 textContent 去修改元素內的文字內容就可以了。透過 JSX 等於我們可以直接把 HTML 放到 JavaScript 中去操作，不再需要先用 querySelector 去選到該元素後才能換掉，而是可以在 HTML 中直接帶入 JavaScript 的變數。 如果現在希望某個使用者的「最佳解答」超過一定數目就在個人資料中額外出現一個獎勵標章時，透過 JSX 這種把 HTML 寫在 JavaScript 中的方式，就可以直接使用 if 判斷式。
 
