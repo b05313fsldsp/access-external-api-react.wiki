@@ -1,8 +1,13 @@
-###### [Day 04 - 計數器] 把 HTML 寫在 JavaScript 中！？ - JSX 的使用
-###### Hooks 讓你的網頁 React 起來 D1
-###### 在特定的 HTML 元素上使用 addEventListener 去監聽事件，再透過 textContent 去修改元素內的文字內容就可以了。透過 JSX 等於我們可以直接把 HTML 放到 JavaScript 中去操作，不再需要先用 querySelector 去選到該元素後才能換掉，而是可以在 HTML 中直接帶入 JavaScript 的變數。 如果現在希望某個使用者的「最佳解答」超過一定數目就在個人資料中額外出現一個獎勵標章時，透過 JSX 這種把 HTML 寫在 JavaScript 中的方式，就可以直接使用 if 判斷式。
-
-###### 用 JSX 寫 Hello World
+###### [Day 06 計數器] 醒醒啊！為什麼一動也不動 - useState 的使用
+###### Hooks Hooks 讓你的網頁 React 起來 AA D1
+###### 已經把計數器的 HTML 放到 JavaScript 中，並且用 JSX 的方式來呈現，但是目前只有畫面還沒有實際的功能。
+#### 讓計數器動起來吧！
+```
+- 在 JSX 中綁定事件監聽器
+- 使用 useState 來定義和改變資料狀態
+- React 只會重新渲染畫面中有變更的部分
+```
+###### 在 React 組件中使用變數 -做法其實是一樣的，因為 React Component 就是一個會回傳 JSX 的 JavaScript 函式。現在，我們先把昨天完成的 <Counter /> 內的數字部分改成用變數來呈現，你可以 Fork 一份昨天在 CodePen的範例（Day 5 - Counter with React Component）來開始今天的練習。
 ```
 <!-- HTML -->
 
