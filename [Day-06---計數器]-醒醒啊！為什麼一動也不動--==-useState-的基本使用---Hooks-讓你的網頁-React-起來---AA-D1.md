@@ -64,3 +64,13 @@ const Counter = () => {
 ReactDOM.render(<Counter />, document.getElementById("root"));
 
 ```
+
+###### 修改的部份如下：
+```
+
+        onClick={() => {
+          console.log(`current Count is ${count}`);
+        }}
+    
+```
+
