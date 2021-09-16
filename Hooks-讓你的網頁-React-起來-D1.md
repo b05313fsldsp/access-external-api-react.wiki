@@ -46,9 +46,9 @@ import React from 'react';
 
 https://unpkg.com/react-dom/umd/react-dom.development.js
 
-import React from 'react';
 import ReactDOM from 'react-dom';
 
+'''
 
 
 
