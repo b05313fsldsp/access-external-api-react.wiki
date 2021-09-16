@@ -48,8 +48,22 @@ https://unpkg.com/react-dom/umd/react-dom.development.js
 
 import ReactDOM from 'react-dom';
 
-'''
+```
+###### 在 JSX 中帶入表達式 - 現在既然我們已經可以把 HTML 的內容寫在 JavaScript 中，自然就可以把 JavaScript 的變數直接帶入 JSX 中，在 JSX 中帶入 JavaScript 變數。要把 JavaScript 變數帶入 JSX 只需使用 { } 大括號即可。 以下面的例子來說， word 被 {} 包起來，所以這裡的 word 就是 JavaScript 的變數：
+```
+<h1>Hello, {word}</h1>
+```
+###### 如果在原本的 Hello World Template 想要帶入 JavaScript 變數的話，就可以這樣做：
+```
+const word = 'React';
 
+ReactDOM.render(
+  <h1>Hello, {word}!</h1>,
+  document.getElementById('root')
+);
+
+```
+###### 就可以把 word 這個變數帶入 HTML 內了
 
 
 
