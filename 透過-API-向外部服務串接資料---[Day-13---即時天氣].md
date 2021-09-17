@@ -22,7 +22,57 @@
 3. 將資料在透過 {} 代入 JSX 內
 
 ---
+// ./src/WeatherApp.js
 
+// STEP 1：載入 useState
+import React, { useState } from 'react';
+import styled from '@emotion/styled';
+
+// ...
+
+const WeatherApp = () => {
+  // STEP 2：定義會使用到的資料狀態
+  const [currentWeather, setCurrentWeather] = useState({
+    observationTime: '2019-10-02 22:10:00',
+    locationName: '臺北市',
+    description: '多雲時晴',
+    temperature: 27.5,
+    windSpeed: 0.3,
+    humid: 0.88,
+  });
+
+  // STEP 3：將資料帶入 JSX 中
+  return (
+    <Container>
+      <WeatherCard>
+        <Location>{currentWeather.locationName}</Location>
+        <Description>
+          {currentWeather.observationTime}
+          {''}
+          {currentWeather.description}
+        </Description>
+        <CurrentWeather>
+          <Temperature>
+            {currentWeather.temperature} <Celsius>°C</Celsius>
+          </Temperature>
+          <Cloudy />
+        </CurrentWeather>
+        <AirFlow>
+          <AirFlowIcon />
+          {currentWeather.windSpeed} m/h
+        </AirFlow>
+        <Rain>
+          <RainIcon />
+          {currentWeather.humid * 100} %
+        </Rain>
+        <Redo />
+      </WeatherCard>
+    </Container>
+  );
+};
+
+export default WeatherApp;
+```
 
 
 
